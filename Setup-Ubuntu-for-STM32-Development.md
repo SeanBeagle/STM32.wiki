@@ -10,7 +10,7 @@ sudo apt install gcc-arm-none-eabi binutils-arm-none-eabi libnewlib-arm-none-eab
 
 ### Install STLINK
 
-```
+```bash
 # Download stlink
 cd ~/dev/embedded
 git clone git@github.com:texane/stlink.git
