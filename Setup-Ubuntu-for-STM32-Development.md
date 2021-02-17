@@ -23,3 +23,6 @@ echo "#STLINK" >> ~/.bashrc
 echo "export PATH=\$PATH:$HOME/stlink/build/Release/_install/usr/local/bin" >> ~/.bashrc
 echo "export LD_LIBRARY_PATH=\$LD_LIBRARY_PATH:$HOME/stlink/build/Release/_install/usr/local/lib" >> ~/.bashrc
 ```
+
+### REFERENCES
+[A Template Project for STM32F103 on Linux](https://blog.gypsyengineer.com/en/diy-electronics/a-template-project-for-stm32f103-on-linux.html)
